@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "RX-2040",
+	"description": {
+		"": "Builds a reference model of the Pimoroni LiPo Amigo Pro in a new document."
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
